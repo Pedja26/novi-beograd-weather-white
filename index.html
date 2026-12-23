@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fa">
+  <title>Novi Beograd Weather</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f5f7fa;
+      color: #172033;
+    }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+    }
+    main {
+      width: min(100% - 2rem, 42rem);
+      padding: 2rem 0;
+      text-align: center;
+    }
+    h1 { margin: 0 0 1.5rem; font-size: clamp(1.75rem, 5vw, 2.5rem); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Novi Beograd Weather</h1>
+    <a class="weatherwidget-io" href="https://forecast7.com/en/44d8120d38/new-belgrade/" data-label_1="NOVI BEOGRAD" data-label_2="WEATHER" data-theme="pure">NOVI BEOGRAD WEATHER</a>
+  </main>
+  <script>
+    !function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src='https://weatherwidget.io/js/widget.min.js';fjs.parentNode.insertBefore(js,fjs);}}(document,'script','weatherwidget-io-js');
+  </script>
+</body>
+</html>
